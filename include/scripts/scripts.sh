@@ -1,0 +1,8 @@
+echo "Today day is {{ macros.datetime.now().strftime('%A') }}"
+echo "DAG run ID is {{ dag_run.run_id }}"
+echo "Execution date is {{ ds }}"
+echo "Data interval start is {{ data_interval_start.strftime('%Y-%m-%d %H:%M:%S') }}"
+echo "Data interval start is {{ data_interval_start.strftime('%A') }}"
+echo "Data interval end is {{ data_interval_end }}"
+echo "Task ID is {{ task.task_id }}"
+echo "DAG ID is {{ dag.dag_id }}"
